@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Smythe&display=swap'); 
+
+body {
+    margin: 0;
+} 
+
+#container {
+    height: 1161px;
+    width: 600px;
+    background-color: rgb(255, 255, 255);
+    margin: auto;
+    border: #d2d2d2 solid 1px;
+    font-family: "Smythe", system-ui;   
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.banner-image {
+    width: 600px;
+}
+
+.item-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-info {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    background: #fff;
+    width: 508px;
+    height: 140px;
+    margin-top: 40px;
+    border-bottom: #d2d2d2 solid 1px;
+}
+
+.item-graphic{
+    font-size: 70px;
+    margin: 0px;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.item-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-title {
+    font-family: "Smythe", system-ui;
+    font-size: 28px;
+    font-weight: 500;
+    color: #111;
+    margin: 0px;
+}
+
+.item-description {
+    font-family: "Smythe", system-ui;
+    font-size: 14px;
+    color: #888;
+    font-weight: 400;
+    margin: 0px;
+}
+
+.item-price {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    margin: 0px;
+}
+
+.add-button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid #d1d1d1;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-left: 20px;
+    margin-top: 20px;
+    color: #333;
+    font-size: 24px;
+    font-weight: 300;
+    padding-bottom: 3px;
+}
+
+.pre-checkout-cntnr {
+    display: flex;
+    flex-direction: column;
+    margin: 0px auto;
+    align-items: center;
+    justify-content: center;
+    width: 508px;
+    height: 319px;
+    margin-top: 30px;
+}
+
+.your-order {
+    font-size:28px;
+    margin: 0px;
+    margin-bottom: 40px;
+}
+
+.your-items-cntnr {
+    display: flex;
+    width: 508px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.your-item-cntnr {
+    display: flex;
+    align-items: center;
+    margin: 0px;
+}
+
+.your-item {
+    font-size: 28px;
+    margin: 0px;
+}
+
+.remove {
+    background: none;
+    border: none;
+    padding-top: 7px;
+}
+
+.your-item-price {
+    font-size: 20px;
+    margin: 0px;
+}
+
+.your-total-cntnr {
+    display: flex;
+    width: 508px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.your-total-cntnr {
+    border-top: #111 solid 2px;
+    margin-bottom: 40px;
+    padding-top: 10px;
+}
+
+.your-total {
+    font-size: 28px;
+    margin: 0px;
+}
+
+.your-total-figure {
+    font-size: 20px;
+    margin: 0px;
+}
+
+.co-btn{
+    background: #16DB99;
+    border: none;
+    border-radius: 3px;
+    width: 508px;
+    height: 60px;
+    cursor: pointer;
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
